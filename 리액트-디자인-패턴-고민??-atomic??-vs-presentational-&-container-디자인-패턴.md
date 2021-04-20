@@ -22,7 +22,8 @@
 **실제 폴더 구조**  
 ![폴더 구조](https://3xyh3sqxv063a8xzo5uk2zn1-wpengine.netdna-ssl.com/wp-content/uploads/2019/10/Screenshot-2019-10-25-at-2.33.30-PM.png)
 
-
+### ref
+- https://medium.com/@inthewalter/atomic-design-for-react-514660f93ba
 
 
 
